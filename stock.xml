@@ -565,7 +565,7 @@
       <offer id="635411000">
         <article>635411000</article>
         <sale>1</sale>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="635412000">
         <article>635412000</article>
@@ -610,7 +610,7 @@
       <offer id="635402000">
         <article>635402000</article>
         <sale>1</sale>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="635405000">
         <article>635405000</article>
@@ -1650,7 +1650,7 @@
       <offer id="630449000">
         <article>630449000</article>
         <sale>1</sale>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="626982000">
         <article>626982000</article>
@@ -14305,7 +14305,7 @@
       <offer id="626196000">
         <article>626196000</article>
         <sale>1</sale>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="626715000">
         <article>626715000</article>
@@ -14455,7 +14455,7 @@
       <offer id="623129000">
         <article>623129000</article>
         <sale>1</sale>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="623230000">
         <article>623230000</article>
@@ -20560,7 +20560,7 @@
       <offer id="626590000">
         <article>626590000</article>
         <sale>1</sale>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="626540000">
         <article>626540000</article>
@@ -23205,7 +23205,7 @@
       <offer id="628276000">
         <article>628276000</article>
         <sale>1</sale>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="616167000">
         <article>616167000</article>
@@ -24825,7 +24825,7 @@
       <offer id="631281000">
         <article>631281000</article>
         <sale>1</sale>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="623371000">
         <article>623371000</article>
